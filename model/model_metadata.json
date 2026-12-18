@@ -1,0 +1,31 @@
+{
+  "model_name": "Logistic Regression (Tuned)",
+  "best_params": {
+    "clf__C": 0.5,
+    "clf__class_weight": "balanced"
+  },
+  "features": [
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Tuition fees up to date",
+    "Debtor",
+    "Scholarship holder",
+    "Age at enrollment",
+    "Admission grade",
+    "Gender",
+    "Daytime/evening attendance",
+    "Displaced"
+  ],
+  "metrics_test": {
+    "Model": "Logistic Regression (Tuned)",
+    "Accuracy": 0.9242,
+    "Precision (Dropout)": 0.8804,
+    "Recall (Dropout)": 0.9331,
+    "F1-Score": 0.906,
+    "ROC-AUC": 0.9702
+  }
+}

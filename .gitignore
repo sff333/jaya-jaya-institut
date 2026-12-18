@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python & Jupyter Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.streamlit/secrets.toml
+
+# File Sistem & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# File Besar Khusus Submission ZIP (tidak perlu ikut ke GitHub)
+*.zip
+*.mp4
+*.mkv
+metabase.db.mv.db
